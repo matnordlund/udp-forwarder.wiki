@@ -37,7 +37,7 @@ When you access the `/api` endpoint of the UDP forwarder, it returns a JSON obje
    - Each client object has the following properties:
      - **ip**: The IP address of the client.
      - **average_logs_per_second**: The average number of log messages received from this client per second.
-     - **total_messages**: The total number of log messages sent by this client since the forwarder started.
+     - **total_messages**: The total number of log messages sent by this client the last hour.
 
    **Example Client Data**:
    ```json
@@ -67,9 +67,9 @@ When you access the `/api` endpoint of the UDP forwarder, it returns a JSON obje
 Using the provided JSON output as an example, we can interpret the following:
 
 - There are **3 clients** currently connected to the forwarder.
-- The client at IP address **192.168.0.2** is sending an average of **314 logs per second**, with a total of **18,854 messages** sent.
-- The client at IP address **192.168.0.254** is sending an average of **33 logs per second**, totaling **2,014 messages**.
-- The client at IP address **192.168.0.3** has sent a total of **11 messages** but is currently not sending any logs (average is **0**).
+- The client at IP address **192.168.0.2** is sending an average of **314 logs per second**, with a total of **18,854 messages** sent the last hour.
+- The client at IP address **192.168.0.254** is sending an average of **33 logs per second**, totaling **2,014 messages** sent the last hour.
+- The client at IP address **192.168.0.3** has sent a total of **11 messages** sent the last hour but is currently not sending any logs (average is **0**).
 - The forwarder is receiving a total of **347 logs per second** from all clients combined and has recorded **20,879 logs** in the last hour.
 - Logs are being forwarded to **10.223.11.12**, and the forwarder is listening on UDP port **514**.
 

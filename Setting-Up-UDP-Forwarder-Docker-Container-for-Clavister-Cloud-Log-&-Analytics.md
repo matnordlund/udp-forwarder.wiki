@@ -41,7 +41,7 @@ connections {
     sase_logging_tunnel {
         remote_addrs = logging01.sase.eu
         version = 2
-        proposals = aes256-sha256-modp2048
+        proposals = aes256-sha256-ecp384
         mobike = no
         fragmentation = yes
 
@@ -60,7 +60,7 @@ connections {
                 remote_ts = 10.223.11.12/32
                 esp_proposals = aes256-sha256
                 rekey_time = 1h
-                start_action = start
+                start_action = trap
             }
         }
         dpd_delay = 30s

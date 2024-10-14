@@ -55,7 +55,7 @@ connections {
         }
 
         children {
-            net {
+            sase_logging_net {
                 local_ts = 10.223.11.1/32
                 remote_ts = 10.223.11.12/32
                 esp_proposals = aes256-sha256

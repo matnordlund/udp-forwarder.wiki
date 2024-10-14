@@ -1,4 +1,4 @@
-This guide provides step-by-step instructions to set up the `udp_forwarder` to forward logs from Clavister NetWall firewalls to the Clavister Cloud Log & Analytics service using Docker.
+This guide provides step-by-step instructions to set up the `udp-forwarder` to forward logs from Clavister NetWall firewalls to the Clavister Cloud Log & Analytics service using Docker.
 
 ```mermaid
 graph TD

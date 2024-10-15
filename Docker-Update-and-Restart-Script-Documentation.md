@@ -6,7 +6,6 @@ This script automates the process of updating a Docker container to the latest v
 
 - Ensure you have Git and Docker installed on your machine.
 - You should have a Docker Compose file (`docker-compose.yml`) in your project directory.
-- Your Dockerfile must be set up to create the desired image.
 
 ## Script Usage
 
